@@ -1,0 +1,64 @@
+### users
+GET http://localhost:3000/users
+authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzJlNDYzMTVlZWRmYTI3ZmI4MmI1NWQiLCJ1c2VyTmFtZSI6IlNoYW5rYXIiLCJ1c2VyRW1haWwiOiJzaGFua2FyQHlvcG1haWwuY29tIiwiaWF0IjoxNzMxNTc0Mzk0LCJleHAiOjE3MzE2NjA3OTR9.A_GSXtbWVNmPgl0GK2OlOZZsZNUlaa6paPy5qY4v-JA
+
+###
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "name":"vegeta",
+    "email":"v@yopmail.com",
+    "password":"123456"
+}
+
+###
+GET http://localhost:3000/users/672e46315eedfa27fb82b55d
+
+
+###
+PATCH http://localhost:3000/users/672e480bae239552b3c14468
+Content-Type: application/json
+
+{
+    "name":"goku",
+    "password":"23311"
+}
+
+###
+DELETE http://localhost:3000/users/672e480bae239552b3c14468
+
+
+### products
+GET http://localhost:3000/products
+authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzJlNDYzMTVlZWRmYTI3ZmI4MmI1NWQiLCJ1c2VyTmFtZSI6IlNoYW5rYXIiLCJ1c2VyRW1haWwiOiJzaGFua2FyQHlvcG1haWwuY29tIiwiaWF0IjoxNzMxNTc0Mzk0LCJleHAiOjE3MzE2NjA3OTR9.A_GSXtbWVNmPgl0GK2OlOZZsZNUlaa6paPy5qY4v-JA
+
+###
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name":"product3",
+    "description":"p3 description",
+    "price":500
+}
+
+###
+POST http://localhost:3000/products/buyProduct
+Content-Type: application/json
+
+{
+    "ids":["673321e2b5aad6b502f5e328","67332205b5aad6b502f5e32d"]
+}
+
+### Orders
+GET http://localhost:3000/orders
+
+###
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email":"shankar@yopmail.com",
+    "password":"12345"
+}

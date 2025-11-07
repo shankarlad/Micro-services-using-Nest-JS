@@ -1,0 +1,19 @@
+import { AbstractDocument } from "@app/common";
+import { Prop, Schema, SchemaFactory } from "@nestjs/mongoose";
+
+@Schema({versionKey: false})
+export class UserDocument extends AbstractDocument {
+    @Prop()
+    name: string;
+
+    @Prop()
+    email: string;
+
+    @Prop()
+    password: string;
+    
+    @Prop({default: Date.now})
+    created_at: Date;
+}
+
+export const UserSchema = SchemaFactory.createForClass(UserDocument)
